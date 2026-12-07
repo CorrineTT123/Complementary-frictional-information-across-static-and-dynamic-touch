@@ -1,4 +1,4 @@
-# Complementary Static and Dynamic Friction for Material-Specific Haptic Interfaces
+# Complementary frictional information across static and dynamic touch supports human material recognition
 
 This repository contains data and analysis code accompanying the manuscript by Yi Tang, Zhirui Liu, Wenhao Xue, et al.
 
@@ -265,7 +265,7 @@ Figure 1 provides a conceptual overview of complementary frictional information 
 
 When using these data or code, cite the associated manuscript.
 
-> Tang, Y., Liu, Z., Xue, W., et al. *Complementary Static and Dynamic Friction for Material-Specific Haptic Interfaces.*
+> Tang, Y., Liu, Z., Xue, W., et al. *Complementary frictional information across static and dynamic touch supports human material recognition*
 
 Corresponding authors:
 
